@@ -11,11 +11,11 @@
 <meta name="theme-color" content="#FAF5EE">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23A8532F'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-style='italic' font-size='34' text-anchor='middle' fill='%23FAF5EE'%3EL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches||/[?&]motion\b/.test(location.search)){document.documentElement.classList.add('m');setTimeout(()=>document.documentElement.classList.remove('m'),3000)}</script>
 <style>
 :root{--primary:#A8532F;--primary-active:#8A4224;--brown:#6B4A35;--canvas:#FAF5EE;--paper:#F3E9DC;--sand:#E9D9C4;--ink:#2B1F18;--body:#4A3B31;--muted:#7A6656;--hairline:#E4D6C4;--dark:#2A1E17;
---serif:"Instrument Serif",Georgia,serif;--sans:"Red Hat Text",system-ui,sans-serif;--ease:cubic-bezier(.22,.8,.24,1);--max:1320px;--g:clamp(20px,4vw,56px)}
+--serif:"Bodoni Moda",Georgia,serif;--sans:"Inter Tight",system-ui,sans-serif;--ease:cubic-bezier(.22,.8,.24,1);--max:1320px;--g:clamp(20px,4vw,56px)}
 *{box-sizing:border-box;margin:0;padding:0}body{font:400 18px/1.6 var(--sans);color:var(--ink);background:var(--canvas);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--g)}
@@ -107,6 +107,25 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 @media (max-width:1024px){.menu{display:none}.hero{grid-template-columns:1fr;min-height:0;max-height:none}.hero-r{height:62vh}.vgrid,.about-grid{grid-template-columns:1fr}.row{grid-template-columns:56px 1fr 40px}.row p{grid-column:2/3}.row .go{grid-row:1;grid-column:3}.cols{grid-template-columns:1fr}.preview{display:none}.row .thumb{display:block;grid-column:2/3;border-radius:14px;overflow:hidden;aspect-ratio:16/9}.row .thumb img{width:100%;height:100%;object-fit:cover}}
 @media (max-width:640px){.nav .btn{display:none}.callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;padding:8px;background:rgba(42,30,23,.94);border-radius:999px;backdrop-filter:blur(10px)}.callbar a{flex:1;height:46px;border-radius:999px;display:grid;place-items:center;font-weight:600;color:#fff}.callbar .c1{background:var(--primary)}footer{padding-bottom:96px}}
 @media (prefers-reduced-motion:reduce){html:not(.force-motion) *{animation:none!important;transition:none!important}html:not(.force-motion).js .manifesto .q .w{opacity:1}}
+
+/* ===== v3: vermilion / ink / white, Bodoni Moda + Inter Tight ===== */
+:root{--primary:#E5481A;--primary-active:#C23A12;--brown:#15110E;--canvas:#ffffff;--paper:#E5481A;--sand:#15110E;--ink:#15110E;--body:#2E2925;--muted:#6B635C;--hairline:#E6E1DC;--dark:#15110E}
+.it{color:var(--primary)}
+.btn-primary{color:#15110E;font-weight:700}.btn-primary:hover{background:#15110E;color:#fff}
+.hero h1{font-weight:500;letter-spacing:-.035em;font-size:clamp(54px,7vw,112px)}.hero h1 .it{font-weight:400}
+.hero-r{background:#15110E}.hero-r img{mix-blend-mode:normal;filter:grayscale(1) contrast(1.15) brightness(.9)}.hero-r::after{background:linear-gradient(180deg,rgba(229,72,26,0) 50%,rgba(229,72,26,.55))}
+.sticker{background:var(--primary);color:#15110E;font:700 26px/1 var(--serif);transform:rotate(-8deg)}.sticker small{color:#15110E}
+.brand{font-weight:600;letter-spacing:-.03em}
+.manifesto{background:#15110E;color:#fff}.manifesto .eyebrow{color:#E5481A}.manifesto .q{font-weight:500;font-style:italic}.manifesto .q .it{color:#E5481A}.manifesto p.sm{color:#A9A19A}
+.index{padding-top:clamp(80px,10vw,140px)}.ihead h2,.steps h2,.about h2,.visit h2{font-weight:500;letter-spacing:-.03em}
+.row h3{font-weight:500}.row .n{color:var(--primary);font-weight:700}
+.steps{background:var(--primary);color:#15110E}.steps .eyebrow{color:#15110E}.steps .it{color:#fff}.col .big{color:#15110E;font-weight:900;font-style:italic}.col p{color:#2E1A10}
+.about{background:#fff}.about-grid{border-top:0}.portrait{background:#15110E}
+.ebook{background:#15110E;color:#fff;border:0}.ebook span{color:#BDB5AE}.ebook .cv{background:var(--primary);color:#15110E}
+.visit h2 .it{color:var(--primary)}.visit .eyebrow{color:var(--primary)}.vcard{border-color:rgba(255,255,255,.18)}.vcard .sm{color:#BDB5AE}.vcard .addr{font-weight:500}
+footer{background:#15110E}
+.callbar .c1{color:#15110E}
+.nav{background:rgba(255,255,255,.94)}.hero h1{font-size:clamp(48px,5.8vw,96px)}
 </style>
 </head>
 <body>
@@ -119,33 +138,33 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <main id="top">
 <section class="hero">
   <div class="hero-l">
-    <div class="eyebrow" data-intro>Nutricionista · Nutrição desportiva · Amoreiras</div>
-    <h1 data-intro-lines aria-label="Para quem treina: comer para render, sem culpa.">
-      <span class="ln"><span>Para quem treina:</span></span>
-      <span class="ln"><span>comer para render,</span></span>
+    <div class="eyebrow" data-intro>Nutrição desportiva e clínica · Amoreiras e online</div>
+    <h1 data-intro-lines aria-label="Ajudo quem treina a render mais, sem culpa.">
+      <span class="ln"><span>Ajudo quem treina</span></span>
+      <span class="ln"><span>a render mais,</span></span>
       <span class="ln"><span class="it">sem culpa.</span></span>
     </h1>
-    <p class="sub" data-intro>Acompanhamento em nutrição desportiva nas Amoreiras, em Lisboa, com uma relação com a comida sem culpa nem compensações.</p>
+    <p class="sub" data-intro>Nutricionista em Lisboa. Consultas presenciais nas Amoreiras e online.</p>
     <div class="actions" data-intro><a class="btn btn-primary" href="tel:+351914979416">Marcar consulta <span class="arr">→</span></a><a class="btn btn-line" href="#areas">Ver áreas</a></div>
-    <div class="meta" data-intro><div><b>Nutrição desportiva</b>Do ginásio à competição</div><div><b>Amoreiras</b>Lisboa</div><div><b>Opções vegetarianas</b>De base vegetal</div></div>
+    <div class="meta" data-intro><div><b>Nutrição desportiva</b>Do ginásio à competição</div><div><b>Presencial e online</b>Amoreiras · Online</div><div><b>Opções vegetarianas</b>De base vegetal</div></div>
   </div>
   <div class="hero-r" data-unveil>
     <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80" alt="Mãos a preparar-se para levantar uma barra no ginásio, a preto e branco" fetchpriority="high" data-parallax="6">
-    <div class="sticker">Sem<br>culpa<small>nem compensações</small></div>
+    <div class="sticker">Online<small>e presencial</small></div>
   </div>
 </section>
 
 <section class="manifesto">
   <div class="wrap">
-    <div class="eyebrow reveal">A minha abordagem</div>
+    <div class="eyebrow reveal">Do Instagram da Luísa</div>
     <p class="q" data-words>A comida não precisa de <span class="it">ser compensada.</span></p>
-    <p class="sm reveal">A alimentação deve encaixar na vida real — incluindo o Natal, os jantares fora e os dias de descanso.</p>
+    <p class="sm reveal">Da publicação de Natal da Luísa no Instagram.</p>
   </div>
 </section>
 
 <section class="index" id="areas">
   <div class="wrap">
-    <div class="ihead"><div><div class="eyebrow reveal">Como posso ajudar</div><h2 class="reveal" style="margin-top:14px">Nutrição pensada <span class="it">para quem treina.</span></h2></div><p class="reveal" style="max-width:380px;color:var(--body)">Do treino de ginásio à competição.</p></div>
+    <div class="ihead"><div><div class="eyebrow reveal">Como posso ajudar</div><h2 class="reveal" style="margin-top:14px">Áreas</h2></div><p class="reveal" style="max-width:380px;color:var(--body)">Nutrição desportiva e clínica.</p></div>
     <div class="rows" id="rows">
       <article class="row" data-img="0"><span class="n">01</span><h3>Nutrição desportiva</h3><p>Plano alimentar ajustado ao seu treino, modalidade e calendário.</p><span class="go">→</span><div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=700&q=70" alt=""></div></article>
       <article class="row" data-img="1"><span class="n">02</span><h3>Antes e depois do treino</h3><p>Orientação sobre o que comer à volta do treino, de forma prática.</p><span class="go">→</span><div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1574665619640-df774e5f01bb?auto=format&fit=crop&w=700&q=70" alt=""></div></article>
@@ -166,7 +185,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <section class="steps" id="como">
   <div class="wrap">
     <div class="eyebrow reveal">Como funciona</div>
-    <h2 class="reveal">Três passos, <span class="it">sem complicar.</span></h2>
+    <h2 class="reveal">Como funciona</h2>
     <div class="cols" data-stagger>
       <div class="col"><div class="big">1</div><h3>Marcação</h3><p>Contacte por telefone ou Instagram para agendar a primeira consulta.</p></div>
       <div class="col"><div class="big">2</div><h3>Primeira consulta</h3><p>Falamos sobre o seu treino, rotina e alimentação, e fazemos a avaliação.</p></div>
@@ -180,9 +199,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <div class="portrait reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=75" alt="Taça de salada colorida" data-parallax="5"><span class="ph">Fotografia da Luísa a confirmar</span></div>
     <div>
       <div class="eyebrow reveal">Sobre</div>
-      <h2 class="reveal" style="margin-top:14px">Olá, sou <span class="it">a Luísa.</span></h2>
-      <p class="reveal">Sou nutricionista em Lisboa e trabalho sobretudo com quem treina. O meu objetivo é ajudar a comer de forma a acompanhar o treino, sem culpa.</p>
-      <p class="reveal">Acredito que a alimentação deve encaixar na vida real — incluindo o Natal, os jantares fora e os dias de descanso.</p>
+      <h2 class="reveal" style="margin-top:14px">Luísa <span class="it">de Castro</span></h2>
+      <p class="reveal">Sou nutricionista em Lisboa e trabalho sobretudo com quem treina. Nutrição desportiva e clínica, com consultas presenciais e online.</p>
+      <p class="reveal">Tem um e-book e marcação online — tudo reunido aqui.</p>
       <div class="ebook reveal"><span class="cv">e</span><div><b>O meu e-book</b><span>Um recurso digital para aprender ao seu ritmo — ligação na versão final.</span></div></div>
       <p class="cp reveal">Cédula profissional da Ordem dos Nutricionistas n.º [XXXXX]</p>
     </div>
@@ -192,7 +211,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <section class="visit" id="visitar">
   <div class="wrap">
     <div class="eyebrow reveal">Consultório</div>
-    <h2 class="reveal">Pronto para <span class="it">marcar?</span></h2>
+    <h2 class="reveal">Marcar <span class="it">consulta</span></h2>
     <div class="vgrid">
       <div class="vcard reveal">
         <div class="addr">R. Tierno Galvan, Torre 3,<br>Piso 6, Sala 606</div>

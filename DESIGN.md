@@ -27,3 +27,11 @@ Warm paper canvas, thin large serif for feeling + sans for facts, pill buttons, 
 - Scroll: fade + 28px rise once; groups cascade at 90ms; gentle parallax ≤ 8%; scroll-lit words where marked.
 - Hover: image zoom ≤ 1.05, ≤ 4px lift, underline draws.
 - No bounce, no spin, no scroll-jacking. Fully disabled under `prefers-reduced-motion` (add `?motion` to the URL to preview anyway). The page is complete if GSAP fails to load.
+
+
+## v3 (dez 2026) — current
+- **Palette:** Vermilion #E5481A · ink #15110E · white. No beige, cream or pastel backgrounds.
+- **Typography:** Bodoni Moda (fashion/sport magazine) + Inter Tight.
+- **Slogan policy:** only the client's own words from Instagram. Real bio slogan used verbatim: "Ajudo quem treina a render mais, sem culpa"; post title "A comida não precisa de ser compensada" credited to her Instagram.
+- Section titles are plain labels (Áreas, Como funciona, Horário & morada) — no invented taglines.
+- Motion unchanged: calm GSAP reveals, no bounce/spin, off under reduced motion (`?motion` to preview).
