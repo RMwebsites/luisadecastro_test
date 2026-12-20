@@ -35,3 +35,9 @@ Warm paper canvas, thin large serif for feeling + sans for facts, pill buttons, 
 - **Slogan policy:** only the client's own words from Instagram. Real bio slogan used verbatim: "Ajudo quem treina a render mais, sem culpa"; post title "A comida não precisa de ser compensada" credited to her Instagram.
 - Section titles are plain labels (Áreas, Como funciona, Horário & morada) — no invented taglines.
 - Motion unchanged: calm GSAP reveals, no bounce/spin, off under reduced motion (`?motion` to preview).
+
+## v4 (20 dez 2026) — Instagram colours, current
+- **Palette (from @nutricionistaluisadecastro):** burgundy #9B1D20 (her "Natal:" headlines) · forest green #17301F (her "Antes do treino" titles) · gold #E0B35A on dark · white. Replaces vermilion/ink. Text on burgundy is white.
+- Typography, layout and slogan policy unchanged from v3.
+- **SEO (googleopt):** canonical, Open Graph complete, JSON-LD (only confirmed facts), `sitemap.xml`, `robots.txt`, width/height on every image. `noindex` is ON while the client hasn't approved the prototype — remove it at launch.
+- **60fps:** no backdrop blur on sticky/fixed bars; motion.js v6 (rAF nav, diffed word reveal, force3D, scrub .4 parallax, layers released after reveals).
