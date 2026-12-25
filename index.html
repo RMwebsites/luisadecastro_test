@@ -47,7 +47,7 @@
 <meta name="theme-color" content="#17301F">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%239B1D20'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-style='italic' font-size='34' text-anchor='middle' fill='%23FAF5EE'%3EL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..600;1,400..500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches||/[?&]motion\b/.test(location.search)){document.documentElement.classList.add('m');setTimeout(()=>document.documentElement.classList.remove('m'),3000)}</script>
 <style>
 :root{--primary:#A8532F;--primary-active:#8A4224;--brown:#6B4A35;--canvas:#FAF5EE;--paper:#F3E9DC;--sand:#E9D9C4;--ink:#2B1F18;--body:#4A3B31;--muted:#7A6656;--hairline:#E4D6C4;--dark:#2A1E17;
@@ -165,6 +165,20 @@ footer{background:#17301F}
 .btn-primary,.sticker,.sticker small,.ebook .cv,.callbar .c1{color:#fff}.btn-primary:hover{background:#17301F;color:#fff}.steps,.col .big{color:#fff}.steps .eyebrow{color:#F3C9C4}.steps .it{color:#E0B35A}.manifesto .eyebrow,.manifesto .q .it,.visit h2 .it,.visit .eyebrow{color:#E0B35A}
 
 .map{background:#17301F}footer{color:#AEB8B0}
+/* ===== v6: match with the Instagram feed (25 Dec 2026) ===== */
+:root{--primary:#4C4A1F;--primary-active:#35340F;--canvas:#F6F0EA;--paper:#E6E4CF;--sand:#E9DFDD;--ink:#23392D;--body:#3E463F;--muted:#626558;--hairline:#D9CDB9;--dark:#23392D;--gold:#8A5E1F;--serif:"Playfair Display",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
+.nav{background:#F6F0EA}.brand,.hero h1,.ihead h2,.steps h2,.about h2,.visit h2,.row h3,.vcard .addr{font-weight:400;letter-spacing:-.02em}.it{color:var(--primary)}
+.btn-primary{color:#fff;font-weight:500}.btn-primary:hover{background:var(--ink)}
+.hero{background:linear-gradient(90deg,#F6F0EA 40%,#EDE5DF)}.hero h1{color:var(--primary);font-style:italic;font-size:clamp(46px,5.100vw,86px);white-space:nowrap;line-height:1.040;margin-top:18px}.hero h1 .it{color:#9B2A22}.hero h1 .ln{padding:.06em .1em .16em 0;margin-bottom:-.16em}
+.lab{display:flex;align-items:center;gap:16px;font-weight:500;font-size:17px;color:var(--gold)}.lab::before{content:"";width:46px;height:1px;background:currentColor}
+.hero{min-height:0}.hero-l{padding-top:36px;padding-bottom:36px}.hero-r{min-height:min(calc(100svh - 110px),760px);background:#E9DFDD;margin:clamp(16px,2vw,28px) clamp(16px,2vw,28px) clamp(16px,2vw,28px) 0;border-radius:18px}.hero-r img{height:100%;margin:0;filter:none}.hero-r::after{display:none}
+.ics{list-style:none;display:flex;gap:30px;margin-top:38px}.ics li{text-align:center;font-weight:500;font-size:15px}.ics i{display:grid;place-items:center;width:66px;height:66px;border-radius:50%;background:#D8D7B4;margin:0 auto 8px}.ics svg{width:32px;fill:none;stroke:var(--primary);stroke-width:1.500;stroke-linecap:round;stroke-linejoin:round}
+.manifesto{background:#fff;color:var(--ink)}.manifesto .q{font-style:normal;font-weight:400}.manifesto .q .it{color:#9B2A22}.index{background:#fff;padding-top:0}
+.row{grid-template-columns:1.100fr 1fr 40px}.row .n{display:none}.row:hover .go{color:#fff}.steps{background:var(--paper);color:var(--ink);border-radius:0}.col{border-top:1px solid #B9B78E;padding-top:26px}.col .big{color:var(--primary);font-weight:400;font-size:clamp(60px,6vw,92px)}.col p{color:var(--body)}
+.about{background:#F6F0EA}.portrait{border-radius:18px;background:#E9DFDD}.portrait img{height:100%;object-position:50% 30%}.ebook{background:#fff;color:var(--ink);border:1px solid #C9A876}.ebook span{color:var(--muted)}.ebook .cv{background:var(--primary);color:#fff}
+.visit,footer{background:#23392D}.visit h2 .it{color:#E3C48F}.visit .btn-primary{background:#E6E4CF;color:var(--ink)}.visit .btn-primary:hover{background:#fff}.vcard{border-radius:18px}.map{border-radius:18px;background:#34503F}
+.callbar{background:#23392D}.callbar .c1{background:#E6E4CF;color:var(--ink)}
+@media (max-width:1024px){.hero-r{margin:0 var(--g) 28px;min-height:0;height:auto;aspect-ratio:1/1}.row{grid-template-columns:1fr 40px}.row p,.row .thumb{grid-column:1/2}.row .go{grid-column:2}}@media (max-width:640px){.hero h1{font-size:11vw}.hero-l{padding-top:26px;padding-bottom:28px}.ics{margin-top:28px;gap:24px}}
 /* ===== perf (60fps): no live backdrop blur on sticky/fixed bars (it repaints every scroll frame); moving layers promoted ===== */
 .nav,.callbar,.caption{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .nav{will-change:transform}
@@ -180,7 +194,7 @@ footer{background:#17301F}
 <main id="top">
 <section class="hero">
   <div class="hero-l">
-    <div class="eyebrow" data-intro>Nutrição desportiva e clínica · Amoreiras e online</div>
+    <div class="lab" data-intro>Nutrição desportiva e clínica</div>
     <h1 data-intro-lines aria-label="Ajudo quem treina a render mais, sem culpa.">
       <span class="ln"><span>Ajudo quem treina</span></span>
       <span class="ln"><span>a render mais,</span></span>
@@ -188,12 +202,9 @@ footer{background:#17301F}
     </h1>
     <p class="sub" data-intro>Nutricionista em Lisboa. Consultas presenciais nas Amoreiras e online.</p>
     <div class="actions" data-intro><a class="btn btn-primary" href="tel:+351914979416">Marcar consulta <span class="arr">→</span></a><a class="btn btn-line" href="#areas">Ver áreas</a></div>
-    <div class="meta" data-intro><div><b>Nutrição desportiva</b>Do ginásio à competição</div><div><b>Presencial e online</b>Amoreiras · Online</div><div><b>Opções vegetarianas</b>De base vegetal</div></div>
+    <ul class="ics" data-intro><li><i><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28s9-9 9-15a9 9 0 0 0-18 0c0 6 9 15 9 15z"/><circle cx="16" cy="13" r="3.500"/></svg></i>Presencial</li><li><i><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="8" width="18" height="12" rx="1.500"/><path d="M4 24h24"/></svg></i>Online</li><li><i><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28V14M16 18c-8 0-9-6-9-9 6 0 9 3 9 9zM16 15c0-6 4-9 9-9 0 5-2 9-9 9z"/></svg></i>Vegetariana</li></ul>
   </div>
-  <div class="hero-r" data-unveil>
-    <img width="1200" height="800" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80" alt="Mãos a preparar-se para levantar uma barra no ginásio, a preto e branco" fetchpriority="high" data-parallax="6">
-    <div class="sticker">Online<small>e presencial</small></div>
-  </div>
+  <div class="hero-r" data-unveil><img width="1200" height="1500" src="https://images.unsplash.com/photo-1542691457-cbe4df041eb2?auto=format&fit=crop&w=1200&h=1500&q=78" alt="Taça de iogurte com granola e frutos vermelhos numa mesa clara" fetchpriority="high"></div>
 </section>
 
 <section class="manifesto">
@@ -204,7 +215,7 @@ footer{background:#17301F}
 
 <section class="index" id="areas">
   <div class="wrap">
-    <div class="ihead"><div><div class="eyebrow reveal">Como posso ajudar</div><h2 class="reveal" style="margin-top:14px">Áreas</h2></div><p class="reveal" style="max-width:380px;color:var(--body)">Nutrição desportiva e clínica.</p></div>
+    <div class="ihead"><div><h2 class="reveal" style="margin-top:14px">Áreas</h2></div><p class="reveal" style="max-width:380px;color:var(--body)">Nutrição desportiva e clínica.</p></div>
     <div class="rows" id="rows">
       <article class="row" data-img="0"><span class="n">01</span><h3>Nutrição desportiva</h3><p>Plano alimentar ajustado ao seu treino, modalidade e calendário.</p><span class="go">→</span><div class="thumb"><img width="700" height="1050" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=700&q=70" alt=""></div></article>
       <article class="row" data-img="1"><span class="n">02</span><h3>Antes e depois do treino</h3><p>Orientação sobre o que comer à volta do treino, de forma prática.</p><span class="go">→</span><div class="thumb"><img width="700" height="933" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1574665619640-df774e5f01bb?auto=format&fit=crop&w=700&q=70" alt=""></div></article>
@@ -224,7 +235,7 @@ footer{background:#17301F}
 
 <section class="steps" id="como">
   <div class="wrap">
-    <div class="eyebrow reveal">Como funciona</div>
+    
     <h2 class="reveal">Como funciona</h2>
     <div class="cols" data-stagger>
       <div class="col"><div class="big">1</div><h3>Marcação</h3><p>Contacte por telefone ou Instagram para agendar a primeira consulta.</p></div>
@@ -236,13 +247,13 @@ footer{background:#17301F}
 
 <section class="about" id="sobre">
   <div class="wrap about-grid">
-    <div class="portrait reveal"><img width="900" height="600" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=75" alt="Taça de salada colorida" data-parallax="5"><span class="ph">Fotografia da Luísa a confirmar</span></div>
+    <div class="portrait reveal"><img width="900" height="600" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=900&h=1125&q=78" alt="Mulher no ginásio com cordas de treino" data-parallax="5"><span class="ph">Fotografia da Luísa a confirmar</span></div>
     <div>
-      <div class="eyebrow reveal">Sobre</div>
+      
       <h2 class="reveal" style="margin-top:14px">Luísa <span class="it">de Castro</span></h2>
       <p class="reveal">Sou nutricionista em Lisboa e trabalho sobretudo com quem treina. Nutrição desportiva e clínica, com consultas presenciais e online.</p>
-      <p class="reveal">Tem um e-book e marcação online — tudo reunido aqui.</p>
-      <div class="ebook reveal"><span class="cv">e</span><div><b>O meu e-book</b><span>Um recurso digital para aprender ao seu ritmo — ligação na versão final.</span></div></div>
+      <p class="reveal">O e-book e a marcação de consultas estão reunidos aqui.</p>
+      <div class="ebook reveal"><span class="cv">e</span><div><b>O meu e-book</b><span>Um recurso digital para aprender ao seu ritmo.</span></div></div>
       <p class="cp reveal">Cédula profissional da Ordem dos Nutricionistas n.º [XXXXX]</p>
     </div>
   </div>
@@ -250,7 +261,7 @@ footer{background:#17301F}
 
 <section class="visit" id="visitar">
   <div class="wrap">
-    <div class="eyebrow reveal">Consultório</div>
+    
     <h2 class="reveal">Marcar <span class="it">consulta</span></h2>
     <div class="vgrid">
       <div class="vcard reveal">
@@ -264,7 +275,7 @@ footer{background:#17301F}
   </div>
 </section>
 </main>
-<footer><div class="wrap"><span>© 2026 Luísa de Castro · Nutricionista · Amoreiras, Lisboa</span><span>Protótipo — fotografias ilustrativas · Cédula [XXXXX]</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Luísa de Castro · Nutricionista · Amoreiras, Lisboa</span><span>Protótipo: fotografias ilustrativas · Cédula [XXXXX]</span></div></footer>
 <div class="callbar"><a class="c1" href="tel:+351914979416">Ligar</a><a href="#visitar">Morada</a></div>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>

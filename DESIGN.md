@@ -41,3 +41,6 @@ Warm paper canvas, thin large serif for feeling + sans for facts, pill buttons, 
 - Typography, layout and slogan policy unchanged from v3.
 - **SEO (googleopt):** canonical, Open Graph complete, JSON-LD (only confirmed facts), `sitemap.xml`, `robots.txt`, width/height on every image. `noindex` is ON while the client hasn't approved the prototype — remove it at launch.
 - **60fps:** no backdrop blur on sticky/fixed bars; motion.js v6 (rAF nav, diffed word reveal, force3D, scrub .4 parallax, layers released after reveals).
+
+## Instagram match (25 Dec 2026), current
+Her feed's light ground #F6F0EA, olive #4C4A1F, forest #23392D, deep red accent. Playfair Display italic + Jost, olive round icons.
